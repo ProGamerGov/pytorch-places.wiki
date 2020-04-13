@@ -14,7 +14,7 @@ Welcome to the pytorch-places wiki!
 * [VGG and other models](https://github.com/ProGamerGov/neural-dream/wiki/Models)
 
 
-List of Projects Using The Models Listed Above:
+**List of Projects Using The Models Listed Above:**
 
 * [neural-dream](https://github.com/ProGamerGov/neural-dream)
 
