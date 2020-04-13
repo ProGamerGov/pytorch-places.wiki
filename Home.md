@@ -1,7 +1,7 @@
 Welcome to the pytorch-places wiki!
 
 
-List Of Models Converted To PyTorch:
+**List Of Models Converted To PyTorch:**
 
 * [pytorch-old-caffemodels](https://github.com/ProGamerGov/pytorch-old-caffemodels)
 
@@ -9,4 +9,6 @@ List Of Models Converted To PyTorch:
 
 * [pytorch-old-tensorflow-models](https://github.com/ProGamerGov/pytorch-old-tensorflow-models)
 
-* [VGG, NIN, and other models](https://github.com/ProGamerGov/neural-dream/wiki/Models)
+* [pytorch-nin](https://github.com/ProGamerGov/pytorch-nin)
+
+* [VGG and other models](https://github.com/ProGamerGov/neural-dream/wiki/Models)
