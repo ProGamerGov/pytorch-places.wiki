@@ -19,3 +19,5 @@ Welcome to the pytorch-places wiki!
 * [neural-dream](https://github.com/ProGamerGov/neural-dream)
 
 * [neural-style-pt](https://github.com/ProGamerGov/neural-style-pt)
+
+* [dream-creator (with a restructured version of the MIT Places 365 GoogleNet model)](https://github.com/ProGamerGov/dream-creator)
